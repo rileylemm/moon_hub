@@ -1,0 +1,16 @@
+{
+  "id": "7e3f2e2a-1b0f-4f36-b4e2-2e4a0e1a2a11",
+  "version": "v1",
+  "taskType": "echo",
+  "ok": true,
+  "output": { "text": "hello world" },
+  "error": null,
+  "agentId": "agent.echo.001",
+  "namespace": "default",
+  "correlationId": "c-12345",
+  "elapsedMs": 12,
+  "respondedAt": "2025-01-01T12:00:00Z",
+  "logs": [
+    { "level": "info", "message": "processed", "ts": "2025-01-01T12:00:00Z" }
+  ]
+}

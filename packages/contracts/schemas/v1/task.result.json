@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moonhub.local/contracts/v1/task.result.json",
+  "title": "task.result.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "taskType", "ok", "namespace", "respondedAt"],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "version": { "type": "string", "const": "v1" },
+    "taskType": { "type": "string" },
+    "ok": { "type": "boolean" },
+    "output": { "type": ["object", "null"] },
+    "error": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "code": { "type": "string" },
+        "message": { "type": "string" },
+        "details": { "type": "object" }
+      }
+    },
+    "agentId": { "type": "string" },
+    "namespace": { "type": "string", "default": "default" },
+    "correlationId": { "type": "string" },
+    "elapsedMs": { "type": "integer", "minimum": 0 },
+    "respondedAt": { "type": "string", "format": "date-time" },
+    "logs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "level": {
+            "type": "string",
+            "enum": ["debug", "info", "warn", "error"]
+          },
+          "message": { "type": "string" },
+          "ts": { "type": "string", "format": "date-time" }
+        },
+        "required": ["level", "message", "ts"]
+      },
+      "default": []
+    }
+  }
+}

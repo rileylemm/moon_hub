@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moonhub.local/contracts/v1/agent.heartbeat.json",
+  "title": "agent.heartbeat",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "health"],
+  "properties": {
+    "id": { "type": "string" },
+    "last_seen": { "type": "string", "format": "date-time" },
+    "health": { "type": "string", "enum": ["ok", "degraded", "error"] },
+    "stats": { "type": "object" },
+    "namespace": { "type": "string", "default": "default" }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moonhub.local/contracts/v1/agent.register.json",
+  "title": "agent.register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "caps", "namespace"],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "version": { "type": "string" },
+    "caps": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "namespace": { "type": "string", "default": "default" },
+    "env": { "type": "object", "additionalProperties": { "type": "string" } },
+    "meta": { "type": "object" },
+    "registeredAt": { "type": "string", "format": "date-time" }
+  }
+}

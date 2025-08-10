@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moonhub.local/contracts/v1/task.create.json",
+  "title": "task.create.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "version",
+    "type",
+    "input",
+    "replyTo",
+    "namespace",
+    "createdAt"
+  ],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "version": { "type": "string", "const": "v1" },
+    "type": { "type": "string", "minLength": 1 },
+    "input": { "type": "object" },
+    "replyTo": { "type": "string", "pattern": "^reply\\.[A-Za-z0-9-]+$" },
+    "priority": {
+      "type": "string",
+      "enum": ["low", "normal", "high"],
+      "default": "normal"
+    },
+    "namespace": { "type": "string", "default": "default" },
+    "correlationId": { "type": "string" },
+    "timeoutMs": { "type": "integer", "minimum": 1 },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "metadata": { "type": "object" }
+  }
+}

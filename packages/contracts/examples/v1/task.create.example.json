@@ -1,0 +1,13 @@
+{
+  "id": "7e3f2e2a-1b0f-4f36-b4e2-2e4a0e1a2a11",
+  "version": "v1",
+  "type": "echo",
+  "input": { "text": "hello world" },
+  "replyTo": "reply.7e3f2e2a-1b0f-4f36-b4e2-2e4a0e1a2a11",
+  "priority": "normal",
+  "namespace": "default",
+  "correlationId": "c-12345",
+  "timeoutMs": 15000,
+  "createdAt": "2025-01-01T12:00:00Z",
+  "metadata": { "requestedBy": "ui" }
+}

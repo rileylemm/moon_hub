@@ -1,0 +1,16 @@
+{
+  "name": "@moonhub/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen:ts": "node scripts/gen-types.js",
+    "validate": "node scripts/validate.js"
+  },
+  "devDependencies": {
+    "json-schema-to-typescript": "^15.0.0",
+    "@types/json-schema": "^7.0.15",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

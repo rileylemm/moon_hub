@@ -1,0 +1,52 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+**/node_modules/
+.npmrc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build outputs
+build/
+dist/
+.out/
+out/
+.next/
+.turbo/
+.cache/
+.eslintcache
+.parcel-cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+coverage/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.pid 

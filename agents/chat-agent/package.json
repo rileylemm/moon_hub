@@ -1,0 +1,14 @@
+{
+  "name": "@moonhub/chat-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "nats": "^2.15.0"
+  }
+}

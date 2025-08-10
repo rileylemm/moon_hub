@@ -1,0 +1,12 @@
+{
+  "name": "@moonhub/web-fetcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "nats": "^2.15.0",
+    "undici": "^6.19.4"
+  }
+}
